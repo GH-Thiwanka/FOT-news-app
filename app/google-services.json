@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "157766529182",
+    "project_id": "fot-news-87b3e",
+    "storage_bucket": "fot-news-87b3e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:157766529182:android:1c94155a22354c74518b8f",
+        "android_client_info": {
+          "package_name": "lk.cmb.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKjQLdpG7J18YKzPkQFWoGLg_uL07Zhyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Left Balloon -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M176,32c-53,0 -96,51.7 -96,112s53,144 96,144 96,-83.7 96,-144 -43,-112 -96,-112zM176,272c-22.1,0 -64,-65.6 -64,-128 0,-47.1 28.7,-80 64,-80s64,32.9 64,80c0,62.4 -41.9,128 -64,128zM176,288v48c0,8.8 7.2,16 16,16s16,-7.2 16,-16v-48h-32z" />
+
+    <!-- Right Balloon -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M336,64c-44.2,0 -80,39.8 -80,88 0,36.6 39.6,116 80,116s80,-79.4 80,-116c0,-48.2 -35.8,-88 -80,-88zM336,248c-20,0 -48,-56.8 -48,-96 0,-26.5 21.5,-48 48,-48s48,21.5 48,48c0,39.2 -28,96 -48,96zM336,272v32c0,8.8 7.2,16 16,16s16,-7.2 16,-16v-32h-32z" />
+
+    <!-- Shine left -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M152,80c-8,0 -16,8 -16,16s8,16 16,16 16,-8 16,-16 -8,-16 -16,-16z" />
+
+    <!-- Shine right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M312,112c-8,0 -16,8 -16,16s8,16 16,16 16,-8 16,-16 -8,-16 -16,-16z" />
+</vector>

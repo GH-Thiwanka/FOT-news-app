@@ -1,0 +1,47 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:layout_marginBottom="16dp"
+    android:background="@drawable/gradient_background"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/dateText1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/search_bar_background"
+        android:padding="6dp"
+        android:text="April 29, 2025"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/eventImage1"
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:layout_below="@id/dateText1"
+        android:layout_marginTop="8dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/dance_day" />
+
+    <TextView
+        android:id="@+id/titleText1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/eventImage1"
+        android:layout_marginTop="8dp"
+        android:text="International Dance Day 2025"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/descText1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/titleText1"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:maxLines="6"
+        android:text="International Dance Day on April 29th is an annual celebration of how dancing positively impacts our lives..."
+        android:textSize="14sp" />
+</RelativeLayout>
